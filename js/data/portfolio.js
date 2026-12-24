@@ -219,6 +219,7 @@ const GITHUB_REPOS = 'https://github.com/awadhehossain?tab=repositories';
 
 export const projectFilters = [
   { id: 'all', label: 'All' },
+  { id: 'web', label: 'Web apps', icon: 'globe' },
   { id: 'robotics', label: 'Robotics', icon: 'robot' },
   { id: 'iot', label: 'IoT', icon: 'leaf' },
   { id: 'ml', label: 'Machine learning', icon: 'network' },
@@ -226,6 +227,134 @@ export const projectFilters = [
 ];
 
 export const projects = [
+  {
+    id: 'fundbridge',
+    title: 'FundBridge',
+    category: 'web',
+    image: 'assets/images/projects/fundbridge.webp',
+    imageSmall: 'assets/images/projects/fundbridge-640.webp',
+    imageAlt: 'Illustration of a mutual fund NAV history chart beside a crowdfunding progress card and an AI assistant card',
+    summary:
+      'A web platform for the Bangladesh market that combines a mutual fund marketplace with ' +
+      'an investment crowdfunding marketplace. Software Engineering Lab project.',
+    details:
+      'FundBridge is an academic prototype: every investment and contribution is simulated. ' +
+      'Investors browse real DSE-listed and open-end funds with sourced NAV history, compare ' +
+      'them and track a simulated portfolio, while organizers run crowdfunding campaigns that ' +
+      'admins review. A separate AI assistant answers questions from FundBridge documents and data.',
+    features: [
+      'Fund list, search, filters, comparison and NAV history for 16 real funds',
+      'Five roles with admin review, a four-eyes rule and an audit log',
+      'Crowdfunding campaigns with all-or-nothing deadlines and contribution limits',
+      'Simulated portfolio with holdings valued at NAV and PDF and CSV reports',
+      'AI assistant in English and Bangla that cites a source for every statement',
+    ],
+    tech: ['React', 'Vite', 'Tailwind', 'Node.js', 'Express', 'MySQL', 'FastAPI'],
+    github: 'https://github.com/awadhehossain/Mutual_Fund',
+    demo: '',
+  },
+  {
+    id: 'bondhunet',
+    title: 'BondhuNet',
+    category: 'web',
+    image: 'assets/images/projects/bondhunet.webp',
+    imageSmall: 'assets/images/projects/bondhunet-640.webp',
+    imageAlt: 'BondhuNet in dark mode: campus channels on the left, a general chat in the middle and nearby laptops on the network panel',
+    summary:
+      'An offline-first campus messenger by Team ERROR 404 that keeps students and teachers ' +
+      'talking over local Wi-Fi, with no internet needed.',
+    details:
+      'BondhuNet is built for internet shutdowns. Laptops find each other with UDP peer ' +
+      'discovery and sync messages, removals and channel changes over TCP sockets (gossip), ' +
+      'so the feed updates live from laptop to laptop. Each role (Student, Class representative, ' +
+      'Teacher, Admin) has fixed tasks, and sign-in uses a two-step code that works without internet.',
+    features: [
+      'UDP peer discovery running on its own threads',
+      'Laptop-to-laptop sync over TCP sockets (gossip), with a live feed',
+      'Student, Class representative, Teacher and Admin roles with fixed tasks',
+      'Two-step sign-in with a campus code or an SMS code, university emails only',
+      'Official notices, channel tools, a Network page and CSRF protection',
+    ],
+    tech: ['Java', 'Spring Boot', 'Thymeleaf', 'MySQL', 'UDP / TCP sockets'],
+    github: 'https://github.com/awadhehossain/Bondhu_Net',
+    demo: '',
+  },
+  {
+    id: 'danascope',
+    title: 'DanaScope',
+    category: 'ml',
+    image: 'assets/images/projects/danascope.webp',
+    imageSmall: 'assets/images/projects/danascope-640.webp',
+    imageAlt: 'Illustration of a mosquito wingbeat waveform and its frequency features feeding a model that flags Aedes aegypti with a dengue alert',
+    summary:
+      'Detects dengue mosquitoes by their wingbeats: classifies the species from a short ' +
+      'recording and flags Aedes, the dengue carrier. AI Lab project.',
+    details:
+      'Every mosquito species beats its wings at its own speed, so the wingbeat works like a ' +
+      'fingerprint. DanaScope turns short wingbeat clips into numerical features and compares ' +
+      'four classical models on the same features, data split and metrics, for two tasks: ' +
+      'which of 6 species it is, and whether it is an Aedes mosquito or not.',
+    features: [
+      'Logistic Regression, Decision Tree, Random Forest and SVM compared fairly',
+      'Features: wingbeat frequency and harmonics, MFCCs, spectral and band energies',
+      'Trained on sensor recordings, tested on real smartphone recordings',
+      'Noise test with fan and traffic noise added to the clips',
+      'Small models that could run inside a low-cost smart trap',
+    ],
+    tech: ['Python', 'Scikit-learn', 'Audio features', 'Machine learning'],
+    github: 'https://github.com/awadhehossain/DanaScope',
+    demo: '',
+  },
+  {
+    id: 'mizan',
+    title: 'Mizan: Good & Bad Deeds Tracker',
+    category: 'web',
+    image: 'assets/images/projects/mizan.webp',
+    imageSmall: 'assets/images/projects/mizan-640.webp',
+    imageAlt: 'Mizan dashboard: a smiling 3D emoji face marked Radiant, quick-add deed buttons and progress rings for today and this week',
+    summary:
+      'A private web app for tracking everyday good and bad deeds, with goals, reports and a ' +
+      '3D emoji face that brightens as your good grows.',
+    details:
+      'Mizan ("the scale") lets you log a deed in two taps, set daily, weekly, monthly or yearly ' +
+      'goals and reflect with reports you can export to PDF or CSV. A procedurally built 3D face ' +
+      'moves through seven moods, and the interface has a modern Islamic theme with Hijri dates.',
+    features: [
+      'Google or email sign-in, with each user able to see only their own data',
+      'Goals for every period, progress rings and a streak counter',
+      '3D mood face with seven states, built in Three.js with no model files',
+      'Reports with charts, a calendar heatmap and PDF or CSV export',
+      'Works offline and syncs later, dark and light mode',
+    ],
+    tech: ['React', 'Vite', 'Three.js', 'Firebase', 'Tailwind'],
+    github: 'https://github.com/awadhehossain/Mizan',
+    demo: 'https://mizan-ochre-nu.vercel.app',
+  },
+  {
+    id: 'salah-tracker',
+    title: 'Salah Tracker',
+    category: 'web',
+    image: 'assets/images/projects/salah-tracker.webp',
+    imageSmall: 'assets/images/projects/salah-tracker-640.webp',
+    imageAlt: 'Salah Tracker home page: the headline Never lose track of a single salah, the five prayer chips and a crescent moon with orbiting orbs',
+    summary:
+      'A web app for tracking the five daily prayers. Sign in with Google and your tracker ' +
+      'follows you to every device.',
+    details:
+      'Tick off Fajr to Isha in one tap, pick any year or month, and see the whole year as a ' +
+      'heatmap with streaks and insights. Prayer times are calculated on the device, and a ' +
+      'Three.js sky shows five orbs that light up as you complete each prayer.',
+    features: [
+      'One-tap check-in for all five prayers, with Jumu\'ah on Fridays',
+      'Year heatmap, streaks, perfect days and a breakdown by prayer',
+      'Optional prayer times calculated on the device, with the Hijri date',
+      'Offline-first, with live sync across devices and a guest mode',
+      '3D sky in Three.js, dark and light mode',
+    ],
+    tech: ['React', 'TypeScript', 'Vite', 'Three.js', 'Firebase'],
+    github: 'https://github.com/awadhehossain/Salah-Tracker',
+    demo: 'https://salah-tracker-wu53.vercel.app',
+  },
   {
     id: 'autonomous-robot',
     title: 'Autonomous Navigation Robot',

@@ -74,6 +74,48 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/images/projects/fundbridge-640.webp" alt="Mutual fund NAV chart beside crowdfunding and AI assistant cards" />
+      <h3>FundBridge</h3>
+      A mutual fund marketplace and investment crowdfunding marketplace for Bangladesh, with an AI assistant (Software Engineering Lab).<br />
+      <sub><b>React · Node.js · Express · MySQL · FastAPI</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Mutual_Fund">GitHub</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/images/projects/bondhunet-640.webp" alt="BondhuNet chat with campus channels and a network panel" />
+      <h3>BondhuNet</h3>
+      An offline-first campus messenger that syncs laptop to laptop over local Wi-Fi with UDP discovery and TCP gossip (Team ERROR 404).<br />
+      <sub><b>Java · Spring Boot · Thymeleaf · MySQL</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Bondhu_Net">GitHub</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/images/projects/danascope-640.webp" alt="Wingbeat waveform feeding a model that flags Aedes" />
+      <h3>DanaScope</h3>
+      Detects dengue mosquitoes by their wingbeats and compares four classical machine-learning models (AI Lab).<br />
+      <sub><b>Python · Scikit-learn · Audio features</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/DanaScope">GitHub</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/images/projects/mizan-640.webp" alt="Mizan dashboard with a 3D emoji face and progress rings" />
+      <h3>Mizan</h3>
+      A good and bad deeds tracker with goals, reports and a 3D mood face.<br />
+      <sub><b>React · Three.js · Firebase · Tailwind</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Mizan">GitHub</a> · <a href="https://mizan-ochre-nu.vercel.app">Live</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/images/projects/salah-tracker-640.webp" alt="Salah Tracker home page with the five prayer chips" />
+      <h3>Salah Tracker</h3>
+      A five daily prayers tracker with Google sign-in, a year heatmap and streaks.<br />
+      <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Salah-Tracker">GitHub</a> · <a href="https://salah-tracker-wu53.vercel.app">Live</a></sub>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <img src="assets/images/projects/autonomous-robot-640.webp" alt="Robot car scanning obstacles with an ultrasonic sensor" />
       <h3>Autonomous Navigation Robot</h3>
       A self-driving rover that reads its distance sensors, decides on a path in real time and steers around obstacles.<br />
