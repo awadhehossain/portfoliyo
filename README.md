@@ -112,7 +112,13 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
       <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
       <sub><a href="https://github.com/awadhehossain/Salah-Tracker">GitHub</a> · <a href="https://salah-tracker-wu53.vercel.app">Live</a></sub>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <img src="assets/images/projects/zakat-calculator-640.webp" alt="Zakat Calculator result page with a 3D character, wealth on a rug and the zakat due" />
+      <h3>Zakat Calculator</h3>
+      A 3D zakat calculator for Bangladesh in Bangla and English, with a PDF report and yearly tracking.<br />
+      <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Zakat_Calculator">GitHub</a> · <a href="https://zakat-calculator-olive.vercel.app">Live</a></sub>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">

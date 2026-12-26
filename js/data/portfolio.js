@@ -228,6 +228,32 @@ export const projectFilters = [
 
 export const projects = [
   {
+    id: 'zakat-calculator',
+    title: 'Zakat Calculator',
+    category: 'web',
+    image: 'assets/images/projects/zakat-calculator.webp',
+    imageSmall: 'assets/images/projects/zakat-calculator-640.webp',
+    imageAlt: 'Zakat Calculator result page at night: a 3D character waving on a patterned rug beside gold, silver and cash, with the zakat due and the full calculation',
+    summary:
+      'A 3D zakat calculator for Bangladesh, in Bangla and English. Pick what you own and ' +
+      'watch it appear beside the character as your zakat is worked out.',
+    details:
+      'The app checks the nisab, subtracts debts and shows every line of the calculation by the ' +
+      'rules of the Hanafi school, with sources. It then links to the official donation pages of ' +
+      'known foundations and never collects or holds money itself. It is a helper for the ' +
+      'calculation, not a fatwa.',
+    features: [
+      'Gold, silver, cash, savings, shares, business goods and debts, with taka and bhori units',
+      'Real-time 3D scene in Three.js, with a drawn version for devices that cannot run it',
+      'Full report as a PDF in Bangla or English, made on the device',
+      'Optional Google sign-in to save each year, protected by per-user Firestore rules',
+      'Day and night themes, keyboard and screen reader support, 75 unit tests',
+    ],
+    tech: ['React', 'TypeScript', 'Three.js', 'Firebase', 'Tailwind'],
+    github: 'https://github.com/awadhehossain/Zakat_Calculator',
+    demo: 'https://zakat-calculator-olive.vercel.app',
+  },
+  {
     id: 'fundbridge',
     title: 'FundBridge',
     category: 'web',
