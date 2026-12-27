@@ -247,7 +247,7 @@ export const projects = [
       'Calendar of filled days, plus reports to save as PDF or CSV in Bangla or English',
       'Reminders counted from the last drink, with a Ramadan mode',
       'Google sign-in to sync devices, protected by per-user Firestore rules, or no account at all',
-      'Works offline and installs like an app, dark and light mode, 34 unit tests',
+      'Works offline and installs like an app, dark and light mode, 35 unit tests',
     ],
     tech: ['React', 'TypeScript', 'Three.js', 'Firebase', 'Vite'],
     github: 'https://github.com/awadhehossain/Drinking_Water_Tracker',
