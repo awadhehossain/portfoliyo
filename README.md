@@ -74,12 +74,21 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/images/projects/pani-640.webp" alt="Pani water tracker: a man at a carved table with a glass of water beside goal rings and pour controls" />
+      <h3>Pani</h3>
+      A daily water tracker in Bangla and English where a 3D character drinks each glass you log and your goals fill.<br />
+      <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Drinking_Water_Tracker">GitHub</a> · <a href="https://pani-water-tracker.vercel.app">Live</a></sub>
+    </td>
+    <td width="50%" valign="top">
       <img src="assets/images/projects/fundbridge-640.webp" alt="Mutual fund NAV chart beside crowdfunding and AI assistant cards" />
       <h3>FundBridge</h3>
       A mutual fund marketplace and investment crowdfunding marketplace for Bangladesh, with an AI assistant (Software Engineering Lab).<br />
       <sub><b>React · Node.js · Express · MySQL · FastAPI</b></sub><br />
       <sub><a href="https://github.com/awadhehossain/Mutual_Fund">GitHub</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/bondhunet-640.webp" alt="BondhuNet chat with campus channels and a network panel" />
       <h3>BondhuNet</h3>
@@ -87,8 +96,6 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
       <sub><b>Java · Spring Boot · Thymeleaf · MySQL</b></sub><br />
       <sub><a href="https://github.com/awadhehossain/Bondhu_Net">GitHub</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/danascope-640.webp" alt="Wingbeat waveform feeding a model that flags Aedes" />
       <h3>DanaScope</h3>
@@ -96,6 +103,8 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
       <sub><b>Python · Scikit-learn · Audio features</b></sub><br />
       <sub><a href="https://github.com/awadhehossain/DanaScope">GitHub</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/mizan-640.webp" alt="Mizan dashboard with a 3D emoji face and progress rings" />
       <h3>Mizan</h3>
@@ -103,8 +112,6 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
       <sub><b>React · Three.js · Firebase · Tailwind</b></sub><br />
       <sub><a href="https://github.com/awadhehossain/Mizan">GitHub</a> · <a href="https://mizan-ochre-nu.vercel.app">Live</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/salah-tracker-640.webp" alt="Salah Tracker home page with the five prayer chips" />
       <h3>Salah Tracker</h3>
@@ -112,6 +119,8 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
       <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
       <sub><a href="https://github.com/awadhehossain/Salah-Tracker">GitHub</a> · <a href="https://salah-tracker-wu53.vercel.app">Live</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/zakat-calculator-640.webp" alt="Zakat Calculator result page with a 3D character, wealth on a rug and the zakat due" />
       <h3>Zakat Calculator</h3>
@@ -119,34 +128,35 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
       <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
       <sub><a href="https://github.com/awadhehossain/Zakat_Calculator">GitHub</a> · <a href="https://zakat-calculator-olive.vercel.app">Live</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/autonomous-robot-640.webp" alt="Robot car scanning obstacles with an ultrasonic sensor" />
       <h3>Autonomous Navigation Robot</h3>
       A self-driving rover that reads its distance sensors, decides on a path in real time and steers around obstacles.<br />
       <sub><b>C++ · Arduino · ESP32 · Ultrasonic sensors · Motor driver</b></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/smart-agriculture-640.webp" alt="Seedlings with a soil moisture probe wired to an ESP32 node" />
       <h3>Smart Agriculture System</h3>
       An ESP32 sensor node that tracks soil moisture, temperature and humidity, and waters the crops automatically.<br />
       <sub><b>ESP32 · C++ · IoT · Sensors · Wi-Fi</b></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/ml-classifier-640.webp" alt="Diseased leaf with detection boxes feeding a neural network" />
       <h3>Crop Health Classifier</h3>
       A TensorFlow image classifier that spots signs of disease in photos of leaves.<br />
       <sub><b>Python · TensorFlow · NumPy · Matplotlib</b></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/images/projects/data-analytics-640.webp" alt="Laptop showing an exploratory data analysis dashboard" />
       <h3>Exploratory Data Analysis</h3>
       A Python workflow that cleans a real-world dataset, explores its trends and turns the findings into clear visual reports.<br />
       <sub><b>Python · Pandas · Matplotlib · Scikit-learn · Jupyter</b></sub>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 

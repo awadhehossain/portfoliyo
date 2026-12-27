@@ -228,6 +228,32 @@ export const projectFilters = [
 
 export const projects = [
   {
+    id: 'pani',
+    title: 'Pani: Daily Water Tracker',
+    category: 'web',
+    image: 'assets/images/projects/pani.webp',
+    imageSmall: 'assets/images/projects/pani-640.webp',
+    imageAlt: 'Pani in dark mode: a man at a carved wooden table with a glass of water, daily, weekly, monthly and yearly goal rings on the left and the pour controls on the right',
+    summary:
+      'A daily water tracker in Bangla and English. Choose how much is in the glass, press ' +
+      'Drink, and a 3D character drinks it while your goals fill.',
+    details:
+      'Pani ("water") suggests a daily goal from your age and weight, or takes your own, and ' +
+      'follows it across the week, month and year. The man, the table and the glass are built ' +
+      'in Three.js with no model files: his arm bends at the elbow and wrist, and the water ' +
+      'stays level as the glass tips.',
+    features: [
+      'Daily, weekly, monthly and yearly goals with progress rings and streaks',
+      'Calendar of filled days, plus reports to save as PDF or CSV in Bangla or English',
+      'Reminders counted from the last drink, with a Ramadan mode',
+      'Google sign-in to sync devices, protected by per-user Firestore rules, or no account at all',
+      'Works offline and installs like an app, dark and light mode, 34 unit tests',
+    ],
+    tech: ['React', 'TypeScript', 'Three.js', 'Firebase', 'Vite'],
+    github: 'https://github.com/awadhehossain/Drinking_Water_Tracker',
+    demo: 'https://pani-water-tracker.vercel.app',
+  },
+  {
     id: 'zakat-calculator',
     title: 'Zakat Calculator',
     category: 'web',
