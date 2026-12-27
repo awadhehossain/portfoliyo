@@ -20,15 +20,15 @@ export const profile = {
   roles: ['Computer Science Student', 'Developer', 'AI & ML Enthusiast'],
   intro:
     'I build across the stack, from Python data pipelines and machine learning models ' +
-    'to microcontrollers that sense and move. I like turning ideas into working ' +
-    'prototypes, and I learn best by building.',
+    'to full-stack web and Android apps and the microcontrollers that sense and move. ' +
+    'I like turning ideas into working products, and I learn best by building.',
 
   /** Phrases cycled by the typing animation in the hero. */
   currently: [
-    'training machine learning models',
-    'analysing data with Pandas',
-    'programming an ESP32',
-    'building autonomous robots',
+    'building BondhuNet, an offline campus messenger',
+    'researching power-aware GPUs for AI',
+    'shipping web and Android apps',
+    'building BD-AgriData, a crop dataset',
     'solving problems in C and C++',
   ],
 };
@@ -162,7 +162,7 @@ export const skillGroups = [
     icon: 'code',
     title: 'Programming',
     blurb: 'The languages I write every week, from quick scripts to low-level firmware.',
-    skills: ['Python', 'C', 'C++', 'Java'],
+    skills: ['Python', 'C', 'C++', 'Java', 'JavaScript', 'TypeScript'],
   },
   {
     id: 'ml',
@@ -170,7 +170,7 @@ export const skillGroups = [
     icon: 'network',
     title: 'Machine Learning',
     blurb: 'Models that learn patterns from data and make predictions on new inputs.',
-    skills: ['Machine Learning fundamentals', 'TensorFlow'],
+    skills: ['Machine Learning fundamentals', 'TensorFlow', 'Keras', 'Scikit-learn', 'OpenCV'],
     illustration: true,
   },
   {
@@ -179,15 +179,15 @@ export const skillGroups = [
     icon: 'chart',
     title: 'Data Science',
     blurb: 'Turning raw, messy data into clear numbers and charts.',
-    skills: ['NumPy', 'Pandas', 'Matplotlib', 'Scikit-learn'],
+    skills: ['NumPy', 'Pandas', 'Matplotlib', 'Scikit-learn', 'Jupyter'],
   },
   {
     id: 'web',
     layout: 'web',
     icon: 'globe',
-    title: 'Web Development',
-    blurb: 'Responsive, accessible interfaces like this one.',
-    skills: ['HTML', 'CSS', 'JavaScript'],
+    title: 'Web & Mobile',
+    blurb: 'Full-stack web apps and their Android versions, from the 3D front end to the database.',
+    skills: ['React', 'Vite', 'Tailwind', 'Three.js', 'Node.js', 'Express', 'Spring Boot', 'MySQL', 'Firebase', 'FastAPI', 'Capacitor (Android)'],
   },
   {
     id: 'hardware',
@@ -202,8 +202,8 @@ export const skillGroups = [
     layout: 'tools',
     icon: 'terminal',
     title: 'Tools',
-    blurb: 'Version control and an editor set up for speed.',
-    skills: ['Git', 'GitHub', 'VS Code'],
+    blurb: 'Version control, an editor set up for speed, and design tools.',
+    skills: ['Git', 'GitHub', 'VS Code', 'Vercel', 'Figma', 'Canva', 'Photoshop'],
   },
 ];
 
@@ -224,6 +224,7 @@ export const projectFilters = [
   { id: 'iot', label: 'IoT', icon: 'leaf' },
   { id: 'ml', label: 'Machine learning', icon: 'network' },
   { id: 'data', label: 'Data analytics', icon: 'chart' },
+  { id: 'research', label: 'Research', icon: 'bulb' },
 ];
 
 export const projects = [
@@ -248,8 +249,9 @@ export const projects = [
       'Reminders counted from the last drink, with a Ramadan mode',
       'Google sign-in to sync devices, protected by per-user Firestore rules, or no account at all',
       'Works offline and installs like an app, dark and light mode, 35 unit tests',
+      'Android app with reminders that arrive while the app is closed, and a button in each reminder that logs the glass',
     ],
-    tech: ['React', 'TypeScript', 'Three.js', 'Firebase', 'Vite'],
+    tech: ['React', 'TypeScript', 'Three.js', 'Firebase', 'Vite', 'Capacitor'],
     github: 'https://github.com/awadhehossain/Drinking_Water_Tracker',
     demo: 'https://pani-water-tracker.vercel.app',
   },
@@ -358,6 +360,56 @@ export const projects = [
     demo: '',
   },
   {
+    id: 'gpu-power-research',
+    title: 'Power-Aware GPU Architecture for AI',
+    category: 'research',
+    image: 'assets/images/projects/gpu-research.webp',
+    imageSmall: 'assets/images/projects/gpu-research-640.webp',
+    imageAlt: 'Illustration of an NVIDIA RTX 5060 Ti graphics card linked to three cards: the five precisions, a power-limit slider from lower caps to the 180 W default, and the metrics measured every run',
+    summary:
+      'Research on how numerical precision and the GPU power limit, separately and together, ' +
+      'change the energy, speed and accuracy of AI inference on an NVIDIA RTX 5060 Ti 16GB.',
+    details:
+      'AI models answer millions of requests, so the energy each prediction costs adds up. ' +
+      'The study changes two knobs at once, precision (FP32, TF32, FP16, BF16 and INT8, all in ' +
+      'TensorRT) and the GPU power limit, on ResNet-50 and BERT-base at three batch sizes, to ' +
+      'find the lowest-energy setting that keeps accuracy close to FP32. Research paper in ' +
+      'progress with my supervisor, Prof. Dr. Md. Motaharul Islam (UIU).',
+    features: [
+      '5 precisions × 4 power limits × 2 models × 3 batch sizes: 120 configurations, 3 repeats each',
+      'Energy per inference from the GPU\'s own NVML energy counter, plus latency, throughput and accuracy',
+      'Fair setup: one backend for every precision, random run order and a fixed fan speed',
+      'Two-way ANOVA to test whether the best power limit depends on the precision',
+    ],
+    tech: ['Python', 'TensorRT', 'PyTorch', 'NVML', 'CUDA'],
+    github: '',
+    demo: '',
+  },
+  {
+    id: 'bd-agridata',
+    title: 'BD-AgriData',
+    category: 'data',
+    image: 'assets/images/projects/bd-agridata.webp',
+    imageSmall: 'assets/images/projects/bd-agridata-640.webp',
+    imageAlt: 'Illustration of a dataset entry for rice with its Bangla and scientific names, seasons, diseases and pests, beside an A to Z list of crops',
+    summary:
+      'A dataset of Bangladesh\'s crops in progress, with one complete entry per crop, from its ' +
+      'Bangla and scientific names to its diseases and pests.',
+    details:
+      'BD-AgriData aims to cover every agricultural crop grown in Bangladesh, category by ' +
+      'category and with all of its varieties, so that a single entry tells you everything ' +
+      'about a crop. Every entry includes the growing season, along with pests, the ' +
+      'pesticides used against them and pictures of each disease.',
+    features: [
+      'One A–Z entry per crop, grouped by category, with every variety',
+      'Bangla name, scientific name, growing season and suitable soil',
+      'Diseases with pictures, pests and the pesticides used against them',
+    ],
+    tech: ['Dataset', 'Agriculture', 'Bangladesh'],
+    github: '',
+    demo: '',
+  },
+  {
     id: 'mizan',
     title: 'Mizan: Good & Bad Deeds Tracker',
     category: 'web',
@@ -401,9 +453,11 @@ export const projects = [
       'Year heatmap, streaks, perfect days and a breakdown by prayer',
       'Optional prayer times calculated on the device, with the Hijri date',
       'Offline-first, with live sync across devices and a guest mode',
+      'Weekly, monthly and yearly reports you can download as a PDF',
+      'Android app with prayer-time notifications and a Mark as prayed button, synced with the website',
       '3D sky in Three.js, dark and light mode',
     ],
-    tech: ['React', 'TypeScript', 'Vite', 'Three.js', 'Firebase'],
+    tech: ['React', 'TypeScript', 'Vite', 'Three.js', 'Firebase', 'Capacitor'],
     github: 'https://github.com/awadhehossain/Salah-Tracker',
     demo: 'https://salah-tracker-wu53.vercel.app',
   },

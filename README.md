@@ -76,9 +76,9 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
     <td width="50%" valign="top">
       <img src="assets/images/projects/pani-640.webp" alt="Pani water tracker: a man at a carved table with a glass of water beside goal rings and pour controls" />
       <h3>Pani</h3>
-      A daily water tracker in Bangla and English where a 3D character drinks each glass you log and your goals fill.<br />
-      <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
-      <sub><a href="https://github.com/awadhehossain/Drinking_Water_Tracker">GitHub</a> · <a href="https://pani-water-tracker.vercel.app">Live</a></sub>
+      A daily water tracker in Bangla and English where a 3D character drinks each glass you log and your goals fill, on the web and on Android.<br />
+      <sub><b>React · TypeScript · Three.js · Firebase · Capacitor</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Drinking_Water_Tracker">GitHub</a> · <a href="https://pani-water-tracker.vercel.app">Live</a> · <a href="https://github.com/awadhehossain/Pani_Andriod">Android app</a></sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/images/projects/fundbridge-640.webp" alt="Mutual fund NAV chart beside crowdfunding and AI assistant cards" />
@@ -115,9 +115,9 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
     <td width="50%" valign="top">
       <img src="assets/images/projects/salah-tracker-640.webp" alt="Salah Tracker home page with the five prayer chips" />
       <h3>Salah Tracker</h3>
-      A five daily prayers tracker with Google sign-in, a year heatmap and streaks.<br />
-      <sub><b>React · TypeScript · Three.js · Firebase</b></sub><br />
-      <sub><a href="https://github.com/awadhehossain/Salah-Tracker">GitHub</a> · <a href="https://salah-tracker-wu53.vercel.app">Live</a></sub>
+      A five daily prayers tracker with Google sign-in, a year heatmap, streaks and PDF reports, on the web and on Android.<br />
+      <sub><b>React · TypeScript · Three.js · Firebase · Capacitor</b></sub><br />
+      <sub><a href="https://github.com/awadhehossain/Salah-Tracker">GitHub</a> · <a href="https://salah-tracker-wu53.vercel.app">Live</a> · <a href="https://github.com/awadhehossain/Salah-Tracker-Android">Android app</a></sub>
     </td>
   </tr>
   <tr>
@@ -155,6 +155,20 @@ Switch with the moon / sun button in the navigation bar. The site opens in dark 
       <h3>Exploratory Data Analysis</h3>
       A Python workflow that cleans a real-world dataset, explores its trends and turns the findings into clear visual reports.<br />
       <sub><b>Python · Pandas · Matplotlib · Scikit-learn · Jupyter</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/images/projects/gpu-research-640.webp" alt="RTX 5060 Ti graphics card linked to precision, power limit and metrics cards" />
+      <h3>Power-Aware GPU Architecture for AI</h3>
+      Research on how precision and the GPU power limit together change the energy, speed and accuracy of AI inference on an RTX 5060 Ti 16GB. Paper in progress with my supervisor, Prof. Dr. Md. Motaharul Islam (UIU).<br />
+      <sub><b>Python · TensorRT · PyTorch · NVML · CUDA</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/images/projects/bd-agridata-640.webp" alt="Dataset entry for rice beside an A to Z list of crops" />
+      <h3>BD-AgriData</h3>
+      A dataset of Bangladesh's crops in progress, with one complete entry per crop: Bangla and scientific names, season, soil, diseases with pictures, pests and pesticides.<br />
+      <sub><b>Dataset · Agriculture · Bangladesh</b></sub>
     </td>
     <td width="50%"></td>
   </tr>
